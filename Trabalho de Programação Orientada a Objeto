@@ -1,0 +1,355 @@
+package com.mycompany.trabalhopoo_israel;
+import java.util.Scanner;
+class TrabalhoPOO_ISRAEL {
+
+
+    public static void main(String[] args) {
+        Scanner menuScanner = new Scanner(System.in);
+        char continuar;
+
+
+        do {
+            System.out.println("|---------------------------------|");
+            System.out.println("| TRABALHO DE POO                 |");
+            System.out.println("| Aluno : Israel Ramos e Ramos    |");
+            System.out.println("|---------------------------------|");
+            System.out.print("\nEscolha uma atividade (1 a 22 ) : ");
+
+
+
+            int opcao = menuScanner.nextInt();
+            switch (opcao) {
+                case 1:  atividade1();  break;
+                case 2:  atividade2();  break;
+                case 3:  atividade3();  break;
+                case 4:  atividade4();  break;
+                case 5:  atividade5();  break;
+                case 6:  atividade6();  break;
+                case 7:  atividade7();  break;
+                case 8:  atividade8();  break;
+                case 9:  atividade9();  break;
+                case 10: atividade10(); break;
+                case 11: atividade11(); break;
+                case 12: atividade12(); break;
+                case 13: atividade13(); break;
+                case 14: atividade14(); break;
+                case 15: atividade15(); break;
+                case 16: atividade16(); break;
+                case 17: atividade17(); break;
+                case 18: atividade18(); break;
+                case 19: atividade19(); break;
+                case 20: atividade20(); break;
+                case 21: atividade21(); break;
+                case 22: atividade22(); break;
+                default:
+                    System.out.println("Opção inválida! Escolha de 1 a 22.");
+            }
+
+            System.out.println("\nDeseja escolher outra atividade? (S/N)");
+            continuar = menuScanner.next().toUpperCase().charAt(0);
+
+        } while (continuar == 'S');
+
+        System.out.println("\n trabalho do israel finalizado! gratidao ! ");
+
+
+        menuScanner.close();
+    }
+    static void atividade1 (){
+        Scanner digite = new Scanner(System.in);
+        System.out.print("Qual a velocidade do seu carro: ");
+        int carro = digite.nextInt();
+        if (carro > 80 ){
+            System.out.println("Voce foi mutado. ultrapasou o limite de velocidade  ");
+        }
+        else{
+            System.out.println("Velocidade permitida, Sem multa");
+        }
+    }
+    static void atividade2 (){
+        Scanner digite = new Scanner(System.in);
+        System.out.printf("Em qual ano estamos: ");
+        int ano = digite.nextInt();
+        System.out.printf("Qual e o ano de nascimento seu: ");
+        int nascimento = digite.nextInt();
+        int idade = ano - nascimento;
+        if (idade >= 16){
+            System.out.printf("Voce ja pode votar por conta da idade: " +idade);
+        }
+        else {
+            System.out.printf("Voce nao pode votar por conta da idade: " +idade);
+        }
+    }
+    static void atividade3 (){
+        Scanner digite = new Scanner(System.in);
+        System.out.printf("Digite primeira nota: ");
+        int nota = digite.nextInt();
+        System.out.printf("Digite segunda nota: ");
+        int nota2 = digite.nextInt();
+        float media = (nota + nota2)/2 ;
+        if (media >= 7){
+            System.out.println("Voce consegiu ter um bom aproveitamento, pela sua nota: "+media);
+        }
+        else {
+            System.out.println("Voce nao consegiu ter um bom aproveitamento, pela sua nota: "+media);
+        }
+    }
+    static void atividade4 (){
+        Scanner digite = new Scanner(System.in);
+        System.out.printf("Digite o numero para calcular se e impar ou par :");
+        int numero = digite.nextInt();
+        if (numero % 2 == 0){
+            System.out.println("Seu numero é par: "+numero);
+        }
+        else{
+            System.out.println("Seu numero é impar: "+numero);
+        }
+    }
+    static void atividade5 (){
+        Scanner digite = new Scanner(System.in);
+        System.out.println("Digite o ano : ");
+        int ano = digite.nextInt();
+        if ((ano % 4 == 0 && ano % 100 != 0) || (ano % 400 == 0 )){
+            System.out.println("Seu ano é bissexto : "+ano);
+        }
+        else{
+            System.out.println("Ano não é bissexto : "+ano);
+        }
+    }
+    static void atividade6 (){
+        Scanner digite = new Scanner(System.in);
+        System.out.println("Alistamento Militar ");
+        System.out.println("Digite sua idade : ");
+        int idade = digite.nextInt();
+        if (idade >= 18){
+            System.out.println("Voce ja pode se alistar : "+idade);
+            System.out.println("Se nao se alistou ainda, ja se esqueceu " +(idade-18));
+        }
+        else{
+            System.out.println("Voce ainda nao pode se alistar por conta da idade " +idade);
+            System.out.println("Falta " +(18-idade)+ " anos para se alistar");
+        }
+    }
+    static void atividade7(){
+        Scanner digite = new Scanner(System.in);
+        System.out.println("Nome : ");
+        String nome = digite.nextLine();
+        System.out.println("Sexo  ( H ou M: ");
+        char sexo = digite.next().toUpperCase().charAt(0);
+        System.out.println("Valor das compras");
+        double compra = digite.nextDouble();
+        if (sexo == 'M'){
+            double desconto = 0.13;
+            double valorF = compra - (compra * desconto);
+            System.out.println("Por ser dia da mulher voce ganha um desconto de 13% ");
+            System.out.println(nome+" seu desconto foi de: R$"+(compra*desconto));
+            System.out.println("Valor final: R$" +valorF);
+        }
+        else if (sexo == 'H'){
+            double desconto = 0.08;
+            double valorF = compra - (compra * desconto);
+            System.out.println("Por ser dia da mulher voce ganha um desconto de 8%");
+            System.out.println(nome+" seu desconto foi de: R$"+(compra*desconto));
+            System.out.println("Valor final: R$" +valorF);
+        }
+    }
+    static void atividade8(){
+        Scanner digite = new Scanner(System.in);
+        System.out.println("Qual a distanica deseja percorrer : ");
+        double KM = digite.nextDouble();
+        if (KM >= 200){
+            System.out.println("O preço do KM será R$ 0.45");
+            System.out.println("Preço que terá que pagar: " +(KM*0.45));
+        }
+        else {
+            System.out.println("O preço do KM será R$0.50");
+            System.out.println("Preço que terá que pagar : " +(KM*0.50));
+        }
+    }
+    static void atividade9(){
+        Scanner digite = new Scanner(System.in);
+        System.out.println("Calcular um triângulo");
+        System.out.println("Informe o valor do segmento 1 : " );
+        double A = digite.nextDouble();
+        System.out.println("Informe o valor do segmento 2 :" );
+        double B = digite.nextDouble();
+        System.out.println("Informe o valor do segmento 3: ");
+        double C = digite.nextDouble();
+        if (A<B+C && B<C+A && C<A+B){
+            System.out.println("é um triângulo");
+            if (A==B && B==C){
+                System.out.println("É um triângulo Equilátero");
+            }
+            if (A!=B && B!=C && C!=A){
+                System.out.println("É um triângulo Escaleno");
+            }
+            else {
+                System.out.println("É um triângulo Isósceles");
+            }
+        }
+
+    }
+    static void atividade10(){
+        Scanner digite = new Scanner(System.in);
+        System.out.println(" Digite a largura do terreno em metros : ");
+        double l = digite.nextDouble();
+
+        System.out.println(" Digite o comprimento do terreno em metros: ");
+        double c = digite.nextDouble();
+
+        double area = l * c;
+
+        System.out.println("Área do terreno : " + area + "m²");
+
+        if (area < 100) {
+            System.out.println("Terreno pupular !");
+        } else if (area <= 500) {
+            System.out.println("Terrono master!");
+        } else {
+            System.out.println("Terreno Vip !");
+        }
+    }
+    static void atividade11(){
+        Scanner digite = new Scanner(System.in);
+        System.out.println("Digite o  seu salário");
+        double salario = digite.nextDouble();
+        System.out.printf("Quantos anos voce tem de empresa ?");
+        int anos = digite.nextInt();
+        if (anos <= 3){
+            double total = salario * 0.03;
+            System.out.printf("Ganha um aumento de 3%");
+            System.out.println("Seu salário: R$"+( salario + total));
+        }
+        else if (anos < 10 ){
+            double total = salario * 0.125;
+            System.out.println("ganha um aumento de 12.5%");
+            System.out.println("Seu salário: R$"+(salario + total));
+        }
+        else {
+            double total = salario * 0.20;
+            System.out.println("ganha um aumento de 20%");
+            System.out.println("Seu salário: R$"+(salario + total));
+        }
+    }
+    static void atividade12(){
+        Scanner digite = new Scanner(System.in);
+        for (int i = 6; i <=11; i++){
+            System.out.printf(i+"+ ");
+        }
+        System.out.println("Acabou!");
+    }
+    static void atividade13(){
+        Scanner digite = new Scanner(System.in);
+        for (int i = 10; i >=0; i--){
+            System.out.printf(i+" +");
+        }
+        System.out.printf("Acabou!");
+    }
+    static void atividade14(){
+        Scanner digite = new Scanner(System.in);
+        for (int i = 0; i <=18; i+=3){
+            System.out.printf(i+" +");
+
+        }
+        System.out.printf("Acabou!");
+    }
+    static void atividade15(){
+        Scanner digite = new Scanner(System.in);
+        for (int i = 100; i >=0; i-=5){
+            System.out.printf(i+" +");
+        }
+        System.out.printf("Acabou!");
+    }
+    static void atividade16(){
+        Scanner digite = new Scanner(System.in);
+        for (int i = 30; i >=1; i--){
+            if (i % 4 == 0) {
+                System.out.printf("["+i+"] ");
+            }
+            else {
+                System.out.printf(i + " +");
+            }
+        }
+    }
+    static void atividade17(){
+        Scanner digite = new Scanner(System.in);
+        System.out.printf("Digite o primeiro valor: ");
+        int primeiro = digite.nextInt();
+        System.out.printf("Digite o valor final: ");
+        int valorFinal = digite.nextInt();
+        System.out.printf("Digite e o incremento: ");
+        int incremento = digite.nextInt();
+        for (int i = primeiro; i <= valorFinal; i+=incremento){
+            System.out.printf(i+"+ ");
+        }
+        System.out.printf("Acabou!");
+
+    }
+    static void atividade18(){
+        Scanner digite = new Scanner(System.in);
+        System.out.printf("Digite o primeiro valor: ");
+        int primeiro = digite.nextInt();
+        System.out.printf("Digite o valor final: ");
+        int valorFinal = digite.nextInt();
+        System.out.printf("Digite e o incremento: ");
+        int incremento = digite.nextInt();
+        if (primeiro < valorFinal){
+            for (int i = primeiro; i <= valorFinal; i+=incremento){
+                System.out.printf(i+" +");
+            }
+        }
+        if (primeiro > valorFinal){
+            for (int i = primeiro; i >= valorFinal; i-=incremento){
+                System.out.printf(i+"+");
+            }
+        }
+        System.out.printf("Acabou!");
+    }
+    static void atividade19(){
+        Scanner digite = new Scanner(System.in);
+        int total = 0;
+        for (int j = 6; j <=100; j+=2){
+            total += j;
+            System.out.printf(j+" + ");
+        }
+        System.out.printf(": "+total);
+    }
+    static void atividade20(){
+        Scanner digite = new Scanner(System.in);
+        int total = 0;
+        for (int j = 500; j >=0; j-=50){
+            total += j;
+            System.out.printf(j+" + ");
+        }
+        System.out.printf(": "+total);
+    }
+    static void atividade21(){
+        Scanner digite = new Scanner(System.in);
+        int numero;
+        int soma = 0;
+        System.out.println("Digi te os numeros para ser somado: ");
+        for (int i = 1 ; i <= 7;i++){
+            numero = digite.nextInt();
+            soma += numero;
+            System.out.print(soma+" + ");
+        }
+    }
+    static void atividade22(){
+        Scanner digite = new Scanner(System.in);
+        int soma = 0;
+        int somaTermos = 0;
+        System.out.printf("Digite o primeiro termo: ");
+        int primeiro = digite.nextInt();
+        System.out.printf("Digite a razão: ");
+        int razao = digite.nextInt();
+        System.out.printf("Digite o total: ");
+        int total = digite.nextInt();
+        for (int i = 1 ; i <= total; i++){
+            somaTermos = primeiro + (i *razao);
+            System.out.printf(somaTermos+ " + ");
+            soma += somaTermos;
+        }
+
+        System.out.println(" : " +soma);
+    }
+}
